@@ -1,4 +1,4 @@
-name: Run Timetable Every 10 Minutes
+name: Run Timetable Every 10 Minutes ok
 
 on:
   schedule:
