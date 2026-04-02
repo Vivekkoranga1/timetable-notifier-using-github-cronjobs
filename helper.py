@@ -13,7 +13,7 @@ match weekday :
     case 2 :
         weekday = "WEDNESDAY"
     case 3 :
-        weekday = "THURUSDAY"
+        weekday = "THURSDAY"
     case 4 :
         weekday = "FRIDAY"
     case _ :
