@@ -19,7 +19,8 @@ current_time = helper.current_time
 with open("timetable.json","r",encoding="utf-16") as time_table:
     data = json.load(time_table)
 
-total_classes = len(data[weekday])
+if weekday != 'HOLIDAY'
+   total_classes = len(data[weekday])
 
 
 for class_ in range(total_classes):
